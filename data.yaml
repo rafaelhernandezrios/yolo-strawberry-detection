@@ -1,7 +1,6 @@
-train: C:/Users/edgar/Downloads/object detection project.v2i.yolov8-obb/train/images
-val: C:/Users/edgar/Downloads/object detection project.v2i.yolov8-obb/valid/images
-test: C:/Users/edgar/Downloads/object detection project.v2i.yolov8-obb/test/images
-
-names: 
+train: train/images
+val: valid/images
+test: test/images
+names:
   0: ripe
   1: unripe
